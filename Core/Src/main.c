@@ -667,13 +667,13 @@ static void MX_GPIO_Init(void)
 
   HAL_GPIO_WritePin(GPIOC, GPIO_PIN_3, GPIO_PIN_RESET);
 
-  /*Configure GPIO pin : PG2 and PG3 for interrupt rising edge */
+  /*Configure GPIO pin : PG2 and PG3 for interrupt falling edge */
   GPIO_InitStruct.Pin = GPIO_PIN_2 | GPIO_PIN_3;
   GPIO_InitStruct.Mode = GPIO_MODE_IT_FALLING;
   GPIO_InitStruct.Pull = GPIO_PULLUP;
   HAL_GPIO_Init(GPIOG, &GPIO_InitStruct);
 
-  /*Configure GPIO pin : PB12 and PB13 for interrupt rising edge */
+  /*Configure GPIO pin : PB12 and PB13 for interrupt falling edge */
   GPIO_InitStruct.Pin = GPIO_PIN_12|GPIO_PIN_13;
   GPIO_InitStruct.Mode = GPIO_MODE_IT_FALLING;
   GPIO_InitStruct.Pull = GPIO_PULLUP;
