@@ -1,0 +1,99 @@
+# =============================================================================
+# STM32 / TouchGFX / CubeIDE — tetris_game_stm32
+# =============================================================================
+
+# --- Build outputs (STM32CubeIDE) -------------------------------------------
+STM32CubeIDE/Debug/
+STM32CubeIDE/Release/
+**/Debug/
+**/Release/
+
+# --- Object / dependency / analysis artifacts --------------------------------
+*.o
+*.d
+*.su
+*.cyclo
+*.lst
+*.list
+*.map
+*.elf
+*.hex
+*.bin
+*.srec
+*.axf
+*.i
+*.ii
+# Note: do NOT ignore *.s / *.ld / *.icf / *.sct — those are sources
+# Note: do NOT ignore bare *.out — TouchGFX ships fontconvert.out / imageconvert.out
+# Note: do NOT ignore *.temp — TouchGFX textconvert Templates use .temp extension
+
+# --- TouchGFX ---------------------------------------------------------------
+TouchGFX/build/
+TouchGFX/**/cache/
+*.cache
+*.touchgfx.part.lock
+*.touchgfx.lock
+TouchGFX/simulator/msvs/
+
+# --- Keil MDK-ARM -----------------------------------------------------------
+MDK-ARM/Objects/
+MDK-ARM/Listings/
+MDK-ARM/Output/
+MDK-ARM/*.uvguix.*
+MDK-ARM/*.uvoptx.bak
+MDK-ARM/JLinkLog.txt
+MDK-ARM/*.dep
+MDK-ARM/*.htm
+MDK-ARM/*.lnp
+MDK-ARM/*.build_log.htm
+
+# --- IAR EWARM --------------------------------------------------------------
+EWARM/settings/
+EWARM/**/Obj/
+EWARM/**/List/
+EWARM/**/Exe/
+EWARM/*.dep
+EWARM/Backup*
+
+# --- Eclipse / STM32CubeIDE user-specific -----------------------------------
+.metadata/
+*.bak
+*.swp
+*~
+.recommenders/
+RemoteSystemsTempFiles/
+
+# Toolchain paths differ per machine — regenerate on import
+STM32CubeIDE/.settings/language.settings.xml
+**/.settings/language.settings.xml
+
+# --- CubeMX / STM32CubeMX ---------------------------------------------------
+*.ioc.bak
+*.mxproject.bak
+*.backup
+~$*
+
+# --- OS / editor ------------------------------------------------------------
+.DS_Store
+.DS_Store?
+._*
+Thumbs.db
+Desktop.ini
+ehthumbs.db
+.Spotlight-V100
+.Trashes
+
+# VS Code / Cursor (keep shared config if added later)
+.vscode/*
+!.vscode/settings.json
+!.vscode/extensions.json
+!.vscode/tasks.json
+!.vscode/c_cpp_properties.json
+!.vscode/launch.json
+.idea/
+*.code-workspace
+
+# --- Misc -------------------------------------------------------------------
+*.log
+*.tmp
+*.stackdump
